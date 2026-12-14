@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-11-10",
+  "included": {
+    "WXuK6gekU1Y": {
+      "title": "AlphaGo",
+      "source": "https://www.reelasdirt.com/alphago",
+      "upload": "https://www.youtube.com/watch?v=WXuK6gekU1Y",
+      "evidence": "The filmmaker's AlphaGo page links WATCH FREE ON YOUTUBE to this exact upload of the complete documentary about DeepMind's computer Go system. Playback is verified separately."
+    },
+    "JQymn5flcek": {
+      "title": "General Magic",
+      "source": "https://gravitasventures.com/?p=2253",
+      "upload": "https://www.youtube.com/watch?v=JQymn5flcek",
+      "evidence": "2018 feature documentary (Tribeca premiere; Gravitas Ventures holds North American rights). Uploaded by Gravitas Documentaries, whose channel description identifies Gravitas Ventures as operator. Upload length 1:32:48 matches the ~93-minute feature."
+    },
+    "YCjNT9qGjh4": {
+      "title": "Half-Life 2: 20th Anniversary Documentary",
+      "source": "https://combineoverwiki.net/wiki/Half-Life_2:_20th_Anniversary_Documentary",
+      "upload": "https://www.youtube.com/watch?v=YCjNT9qGjh4",
+      "evidence": "Feature documentary produced by Secret Tape for Valve and published on Valve's official channel on 2024-11-15. Upload length 2:01:18 matches the listed 2:01:17 runtime. Subject: software development of Half-Life 2 and the origin of Steam."
+    },
+    "4Q7FTjhvZ7Y": {
+      "title": "Code Rush",
+      "source": "https://en.wikipedia.org/wiki/Code_Rush",
+      "upload": "https://www.youtube.com/watch?v=4Q7FTjhvZ7Y",
+      "evidence": "2000 PBS documentary by David Winton about Netscape engineers and the Mozilla open-source release, relicensed by the director under CC BY-NC-SA 3.0 US, which permits this noncommercial rehost. Upload length 56:09 matches the listed 56-minute runtime."
+    }
+  },
+  "excluded": {
+    "nO5vjmDFZaI": "BBS: The Documentary is a complete CC BY-SA upload, but it is an eight-episode series, not a film.",
+    "LRhbcDzbGSU": "Google Tech Talk that screens only part of GET LAMP (78-minute film) plus discussion; not the complete film.",
+    "jw8K460vx1c": "Revolution OS: complete feature, but uploaded by an unaffiliated channel without a license.",
+    "XXBxV6-zamM": "Micro Men is a TV drama, not a documentary, uploaded by an unaffiliated channel.",
+    "Xe5AE-qYan8": "The KGB, the Computer and Me: TV documentary uploaded by an unaffiliated channel.",
+    "PGv5BqNL164": "The KGB, the Computer and Me: TV documentary uploaded by an unaffiliated channel.",
+    "EcKxaq1FTac": "The KGB, the Computer and Me: TV documentary uploaded by an unaffiliated channel.",
+    "1iAJPoc23-M": "Hyperland: BBC TV documentary uploaded by an unaffiliated channel.",
+    "SGJ5cZnoodY": "WIRED Future Cities episode; long-form series episode, not a film (editorial rule 2026-11-10)."
+  },
+  "policy": "Films are official full-length documentary films about IT, at least 40 minutes, uploaded by the rights holder or under a license that permits the upload (editorial rule 2026-11-10). Long YouTube episodes, video essays, series, talks and unaffiliated reuploads are not films. A documentary classification is only a candidate; unverified candidates keep their topical memberships. The Thinking Game d95J8yzvjbQ is outside the pinned source snapshot."
+}

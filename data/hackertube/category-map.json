@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "categories": {
+    "engineering": {
+      "areas": ["software"],
+      "topics": ["databases-storage", "distributed-systems", "operating-systems", "linux-open-source-os", "networking-internet", "cloud-devops-sre", "security-hacking", "cryptography", "systems-other", "machine-learning", "llms-generative-ai", "computer-vision-speech", "data-science-statistics", "data-visualization", "algorithms-data-structures", "computational-theory", "logic-formal-methods", "information-theory", "computer-architecture", "embedded-diy-electronics", "computer-graphics-rendering", "game-programming-engines", "history-of-computing", "gui-hci-history"],
+      "aliases": ["инженерия", "программирование", "разработка", "software", "engineering"]
+    },
+    "space": {"areas": [], "topics": ["space-exploration", "cosmology-astrophysics"], "aliases": ["космос", "астрономия", "space", "astronomy"]},
+    "science": {"areas": ["math-theory", "physics-space"], "topics": ["neuroscience-brain", "consciousness-mind", "evolution-genetics", "biology-biotech", "geology-earth-science", "nuclear-energy", "climate-science", "renewables-storage", "science-method-communication"], "aliases": ["наука", "научпоп", "science"]},
+    "films": {"areas": [], "topics": [], "aliases": ["фильм", "фильмы", "документальный", "documentary"]}
+  },
+  "topicAliases": {
+    "machine-learning": ["машинное обучение", "machine learning", "ml"],
+    "llms-generative-ai": ["искусственный интеллект", "нейросети", "генеративный", "языковые модели", "llm", "ai"],
+    "algorithms-data-structures": ["алгоритмы", "структуры данных", "algorithms"],
+    "databases-storage": ["базы данных", "database", "sql"],
+    "distributed-systems": ["распределенные системы", "distributed systems"],
+    "operating-systems": ["операционные системы", "operating systems"],
+    "security-hacking": ["безопасность", "security", "хакеры"],
+    "cryptography": ["криптография", "шифрование", "cryptography"],
+    "space-exploration": ["космос", "ракеты", "полеты", "space", "rockets"],
+    "cosmology-astrophysics": ["астрофизика", "вселенная", "черные дыры", "astrophysics", "cosmology"],
+    "pure-mathematics": ["математика", "линейная алгебра", "mathematics"],
+    "neuroscience-brain": ["мозг", "нейронаука", "neuroscience"],
+    "evolution-genetics": ["эволюция", "генетика", "evolution"],
+    "biology-biotech": ["биология", "биотехнологии", "biology"],
+    "quantum-physics": ["квантовая физика", "quantum"],
+    "history-of-computing": ["история компьютеров", "история вычислений"],
+    "web-development": ["веб", "фронтенд", "frontend", "web"],
+    "systems-programming-languages": ["системное программирование", "rust", "c++", "go"],
+    "scripting-languages": ["python", "питон", "javascript", "ruby"],
+    "software-architecture-design": ["архитектура", "проектирование", "architecture"],
+    "testing-debugging-tools": ["тестирование", "отладка", "testing", "debugging"]
+  }
+}

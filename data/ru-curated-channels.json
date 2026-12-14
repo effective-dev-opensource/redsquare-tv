@@ -1,0 +1,700 @@
+{
+ "asOf": "2026-11-11",
+ "targets": {
+  "math": 1000000,
+  "physics": 1000000,
+  "space": 1000000,
+  "engineering": 1000000
+ },
+ "minViews": {
+  "math": 6000,
+  "physics": 6000,
+  "space": 6000,
+  "engineering": 300
+ },
+ "perChannelCap": 25,
+ "perChannelCapRelaxed": 25,
+ "dubShareMax": 1,
+ "channels": [
+  {
+   "ref": "id:UCWk8OxsylgmZ_VgY7jC9pjQ",
+   "subject": "math",
+   "kind": "original",
+   "why": "Savvateev (MIPT/HSE professor) lectures and talks on math",
+   "require": "математик|теорем|задач|парадокс|доказательств|теори\\w* игр|алгоритм|гипотез|Пуанкаре|топологи|геометр|числ|вероятност|логик|множеств|бесконечн|алгебр|матриц|формул|уравнен|функци|стратеги|комбинаторик|симметри|шахмат"
+  },
+  {
+   "ref": "id:UCf0JvgUUlVF2HUaQ2-uemDA",
+   "subject": "math",
+   "kind": "original",
+   "why": "Savvateev and Rodnaya Shkola math lessons and lectures",
+   "require": "математик|теорем|задач|парадокс|доказательств|теори\\w* игр|алгоритм|гипотез|Пуанкаре|топологи|геометр|числ|вероятност|логик|множеств|бесконечн|алгебр|матриц|формул|уравнен|функци|стратеги|комбинаторик|симметри|шахмат"
+  },
+  {
+   "ref": "id:UCo2JwjPSEc9U8ZJ_KQi6rDQ",
+   "subject": "math",
+   "kind": "original",
+   "why": "Trushin: university-level analysis/algebra lectures (exam-prep videos excluded)",
+   "maxPages": 20,
+   "require": "математическ|анализ|алгебр|геометр|матриц|интеграл|производн|предел|ряд|вероятност|комплексн|уравнен|теорем|матан|математика вокруг|парадокс|числ|функци|множеств|комбинаторик"
+  },
+  {
+   "ref": "handle:Math_etudes",
+   "subject": "math",
+   "kind": "original",
+   "why": "Math olympiad and higher math problems explained"
+  },
+  {
+   "ref": "id:UCSPd93is2UQsd_jZ6yHBfqQ",
+   "subject": "auto",
+   "kind": "original",
+   "why": "PostNauka: short lectures by scientists; title-keyword routed to subjects",
+   "maxPages": 40
+  },
+  {
+   "ref": "id:UCFvR2L0rclFGWmzS_tlNVWQ",
+   "subject": "auto",
+   "kind": "original",
+   "why": "MIPT Lektorium: university lectures",
+   "maxPages": 20
+  },
+  {
+   "ref": "id:UCTkysz31rb357OusMOOeIEw",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Elementy.ru science portal: physics lectures"
+  },
+  {
+   "ref": "handle:MSU_112",
+   "subject": "auto",
+   "fallback": "physics",
+   "kind": "original",
+   "why": "MSU physics faculty lectures recorded by a student"
+  },
+  {
+   "ref": "id:UCc0l0LssuALqj3rUI3MgYog",
+   "subject": "physics",
+   "kind": "original",
+   "why": "Physics for everyone, SPbU physics faculty"
+  },
+  {
+   "ref": "id:UCMrD1wosgsUpu3AE7IlIjZQ",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Vselennaya Plus: astronomy explainers"
+  },
+  {
+   "ref": "id:UC4WAsHhtleuEGKX9x_Kbd9w",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Vladimir Surdin podcast: astronomer conversations"
+  },
+  {
+   "ref": "id:UCGk5wyYgpGKuu5Wkjg0WIzQ",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Sergei Popov, astrophysicist: lectures"
+  },
+  {
+   "ref": "id:UC-yTIuKauNecL0Tl6ChD0yw",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Alpha Centauri: educational space project"
+  },
+  {
+   "ref": "id:UCWZCLwk0D-yvuZ7UDKEONvw",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Moscow Planetarium: astronomy lectures"
+  },
+  {
+   "ref": "handle:MoscowAstroClub",
+   "subject": "space",
+   "kind": "original",
+   "why": "Moscow Astronomy Club lectures"
+  },
+  {
+   "ref": "handle:ProstoKosmos_Journal",
+   "subject": "space",
+   "kind": "original",
+   "why": "Prosto Kosmos: lectures by scientists"
+  },
+  {
+   "ref": "id:UCWZPYE73uRi4492M6uTaKGg",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Horizons of Space: lectures on astronomy and cosmology"
+  },
+  {
+   "ref": "id:UCJKZzUdO9eGEOZz_QJd1ogA",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Nauchnaya Rossiya portal: lectures",
+   "maxPages": 15
+  },
+  {
+   "ref": "id:UCwHL6WHUarjGfUM_586me8w",
+   "subject": "auto",
+   "kind": "original",
+   "why": "HighLoad++ conference talks",
+   "maxPages": 20,
+   "cap": 25,
+   "fallback": "engineering"
+  },
+  {
+   "ref": "id:UCYrGYT7BswsJGkmG7-IAF8g",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Joker/JPoint JUG.ru conference talks",
+   "maxPages": 20,
+   "cap": 25,
+   "fallback": "engineering"
+  },
+  {
+   "ref": "id:UCX6fjZa167tSy_4ryTLcOBw",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Heisenbug testing conference talks",
+   "maxPages": 15,
+   "cap": 25
+  },
+  {
+   "ref": "id:UCO2w0cpl1wxygHjQH6eEfEg",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "AvitoTech engineering talks",
+   "maxPages": 15,
+   "cap": 25
+  },
+  {
+   "ref": "id:UCVU0Ml1l_Y90wmy5EjWTSng",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Selectel infrastructure talks",
+   "maxPages": 15,
+   "cap": 25
+  },
+  {
+   "ref": "id:UCNuItlOR3qXZBtMRwb4GoBg",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Yandex for Developers talks",
+   "maxPages": 15,
+   "cap": 25
+  },
+  {
+   "ref": "id:UC0YHNueF-3Nh3uQT0P4YQZw",
+   "subject": "auto",
+   "fallback": "engineering",
+   "kind": "original",
+   "why": "Computer Science Center: university CS lectures",
+   "maxPages": 20
+  },
+  {
+   "ref": "handle:PodlodkaCrew",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Podlodka Crew IT conferences",
+   "maxPages": 15,
+   "cap": 25
+  },
+  {
+   "ref": "id:UCrzOqlmsQ_QF1Oi455sGfzA",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Kod Zholtyj: T-Bank engineering team"
+  },
+  {
+   "ref": "id:UCPF_6pUMKmdrx52ihP8ijsQ",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "T-Bank Mobile Dev talks",
+   "cap": 25
+  },
+  {
+   "ref": "id:UCJ9v015sPgEi0jJXe_zanjA",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "C++ Russia conference talks",
+   "maxPages": 12,
+   "cap": 25
+  },
+  {
+   "ref": "id:UC1nDIT9thqoFSSxvLyPHF5w",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "DevOpsConf talks",
+   "maxPages": 12,
+   "cap": 25
+  },
+  {
+   "ref": "id:UC-OVMPlMA3-YCIeg4z5z23A",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "MoscowPython meetup talks",
+   "maxPages": 12,
+   "cap": 25
+  },
+  {
+   "ref": "id:UCc8_XiJXPMz699NvDmtGoTA",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "ITMO applied math and CS lectures",
+   "maxPages": 12
+  },
+  {
+   "ref": "id:UCvmBEbr9NZt7UEh9doI7n_A",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Konstantin Vladimirov: C++/compilers lectures (MIPT, Syntacore)",
+   "cap": 25,
+   "maxPages": 15
+  },
+  {
+   "ref": "id:UCCqNFXg3NRbRA6qNKFRecdw",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Ozon Tech engineering talks",
+   "cap": 25,
+   "maxPages": 15
+  },
+  {
+   "ref": "handle:vkteamchannel",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "VK Team tech talks and conference recordings",
+   "cap": 25,
+   "maxPages": 15
+  },
+  {
+   "ref": "id:UCyU1m2Y9KmLR25AaOP_bTBA",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "MIPT FPMI (Fizteh school of applied math and CS) lectures",
+   "cap": 25,
+   "maxPages": 15
+  },
+  {
+   "ref": "handle:DeepLearningSchool",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Deep Learning School (MIPT FPMI) lectures",
+   "cap": 25,
+   "maxPages": 15
+  },
+  {
+   "ref": "id:UCiCkytLBMNdUaLaDHi6OW1Q",
+   "subject": "auto",
+   "kind": "original",
+   "why": "JUG Ru Group conference talks",
+   "cap": 25,
+   "maxPages": 15,
+   "fallback": "engineering"
+  },
+  {
+   "ref": "handle:DotNextConf",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "DotNext conference talks",
+   "cap": 25,
+   "maxPages": 15,
+   "optional": true
+  },
+  {
+   "ref": "handle:HolyJSConf",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "HolyJS conference talks",
+   "cap": 25,
+   "maxPages": 15,
+   "optional": true
+  },
+  {
+   "ref": "handle:MobiusConf",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Mobius mobile conference talks",
+   "cap": 25,
+   "maxPages": 15,
+   "optional": true
+  },
+  {
+   "ref": "handle:SmartDataConf",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "SmartData conference talks",
+   "cap": 25,
+   "maxPages": 15,
+   "optional": true
+  },
+  {
+   "ref": "handle:opendatascience",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Open Data Science (ODS) talks",
+   "cap": 25,
+   "maxPages": 15,
+   "optional": true
+  },
+  {
+   "ref": "handle:ods_ai",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Open Data Science (ODS) talks",
+   "cap": 25,
+   "maxPages": 15,
+   "optional": true
+  },
+  {
+   "ref": "id:UCUHiG12vVdFb88fwFK0Ge9Q",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Polytechnic Museum: lectures and talks with scientists and engineers",
+   "maxPages": 15,
+   "cap": 25
+  },
+  {
+   "ref": "id:UCiVZttFkdEwMi3QXpRqFTzQ",
+   "subject": "heritage",
+   "theme": "ru-heritage",
+   "kind": "original",
+   "why": "Gosteleradiofond Soviet TV archive: Soviet space/engineering/computing films and lectures",
+   "maxPages": 40,
+   "cap": 25
+  },
+  {
+   "ref": "id:UCOcpUgXosMCIlOsreUfNFiA",
+   "subject": "heritage",
+   "theme": "ru-heritage",
+   "kind": "original",
+   "why": "Roscosmos TV: history documentaries (launch broadcasts excluded)",
+   "maxPages": 15,
+   "cap": 25
+  },
+  {
+   "ref": "id:UCWfhBu4fAt126ZbxREz3IBw",
+   "subject": "physics",
+   "kind": "original",
+   "why": "Pavel Viktor: physics lessons (beginner/school titles are dropped per video)",
+   "maxPages": 20
+  },
+  {
+   "ref": "handle:nowchpok",
+   "subject": "auto",
+   "kind": "original",
+   "why": "Nauchpok: science explainers",
+   "maxPages": 14
+  },
+  {
+   "ref": "id:UCQfwKTJdCmiA6cXAY0PNRJw",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Timofey Khiryanov (MIPT): algorithms lectures (intro titles dropped per video)",
+   "maxPages": 10,
+   "cap": 25
+  },
+  {
+   "ref": "id:UCTUyoZMfksbNIHfWJjwr5aQ",
+   "subject": "engineering",
+   "kind": "original",
+   "why": "Yandex Education/Academy lectures: candidate source only, every video passes the review gate",
+   "maxPages": 15,
+   "cap": 25
+  }
+ ],
+ "heritageTarget": 1000000,
+ "unitBudget": 6000,
+ "vertDider": {
+  "channelId": "UCY6zVRa3Km52bsBmpyQnk6A",
+  "minDuration": 120,
+  "minViews": 20000,
+  "cap": 1000000,
+  "playlists": [
+   {
+    "match": "^Курс лекций Ричарда Фейнмана",
+    "subject": "physics"
+   },
+   {
+    "match": "^Серии Фейнмана",
+    "subject": "physics"
+   },
+   {
+    "match": "^Минута Физики",
+    "subject": "physics"
+   },
+   {
+    "match": "^Крис Хэдфилд",
+    "subject": "space"
+   },
+   {
+    "match": "^Саманта Кристофоретти",
+    "subject": "space"
+   },
+   {
+    "match": "^«Розетта»",
+    "subject": "space"
+   },
+   {
+    "match": "^Triaxial Space",
+    "subject": "space"
+   },
+   {
+    "match": "^Fraser Cain",
+    "subject": "space"
+   },
+   {
+    "match": "^Линейная алгебра",
+    "subject": "math"
+   },
+   {
+    "match": "^Мнимые числа",
+    "subject": "math"
+   },
+   {
+    "match": "^3Blue1Brown",
+    "subject": "math"
+   },
+   {
+    "match": "^Robert Miles",
+    "subject": "auto",
+    "fallback": "engineering"
+   },
+   {
+    "match": "^Rational Animations",
+    "subject": "auto",
+    "fallback": "engineering"
+   },
+   {
+    "match": "^Captain Disillusion",
+    "subject": "auto",
+    "fallback": "physics"
+   },
+   {
+    "match": "^Veritasium",
+    "subject": "auto",
+    "fallback": "physics"
+   },
+   {
+    "match": "^Космос$",
+    "subject": "space"
+   },
+   {
+    "match": "^Математика$",
+    "subject": "math"
+   },
+   {
+    "match": "^Физика$",
+    "subject": "physics"
+   },
+   {
+    "match": "^Технологии$",
+    "subject": "auto",
+    "fallback": "engineering"
+   },
+   {
+    "match": "^Химия$",
+    "subject": "physics",
+    "flag": "chemistry (subject mapped to physics, category science)"
+   }
+  ]
+ },
+ "seedVideos": [
+  "lHbFWSq87lU",
+  "sFt8QWzXTtc",
+  "bqxyonRbT0Q",
+  "qw758x3ilek",
+  "vFfKzmltRKw",
+  "-UB3PwWRBTw",
+  "KTEEAj_AbZo",
+  "-qysAIPMc5M",
+  "VIaa3GejWDo",
+  "-LNliIS-AiE",
+  "XGiX8l6YBhg",
+  "TsRaIhnjekM",
+  "t-lhcg0i2Rk",
+  "CtHoTTTBt38",
+  "IO4-YwhyvrM",
+  "uKM9ZuQB3MA",
+  "ztV7T73Mi1k",
+  "23BupB3vkdc",
+  "TWmVIzsGsB4",
+  "UyyAUOVIpLc",
+  "tWjIs6awYFI",
+  "yzM5JqOZAAA",
+  "E3citpA1dzw",
+  "7DoIEPBkOmU",
+  "KEiox9Oh_P8",
+  "JQA2PGqajNc",
+  "l31yrePsuZ0",
+  "8g18IslhX_g",
+  "KIRfWXb57iM",
+  "Lzq9Lc8e97g",
+  "3AaCaZPPlB0",
+  "ygTn8pW1Z1k",
+  "-JNhle-ZSyE",
+  "IOsdDnFW74M",
+  "M5XFoOf2krM",
+  "8hje4lg1-uw",
+  "DMb1F03aYA4",
+  "hvK8kyRhg9M",
+  "bFMrbeBdSRI",
+  "VyCq9AQ_8lo",
+  "ry_3S5vtnjo",
+  "Wq1utsnQvw4",
+  "IWu1vBVG0w4",
+  "g8Q3-O9raw8",
+  "d_WNw1sJ_pQ",
+  "9QWdfnoQ7wg",
+  "CDZOdOPRvCw",
+  "YhqBFPO0Q3w",
+  "5rAjzx0lsiY",
+  "euJl3jBE3zw",
+  "qvUwvMAYYcs",
+  "ckNogN2vaFA",
+  "A1nyzzR_3yU",
+  "BG-CfKG3L-I",
+  "5g17XCiGR-Q",
+  "OozqfR5JVfo",
+  "N24aQ_Ul5hU",
+  "9lFIcI1KHY8",
+  "ovvUvqYW7QU",
+  "GZjVvUjnAQw",
+  "LWhgg0xwF0Y",
+  "rpXRY2F7R1U",
+  "RcUWmpfosvY",
+  "1h84tBPFBoU",
+  "P1OjLh2U4lw",
+  "Jk5PoZ2usrY",
+  "z8FSpUgooI",
+  "LSWYa234l1I",
+  "ftu_YIs9zzo",
+  "wEByzOwsCAQ",
+  "SteyfKzJ8dA",
+  "eBrClEapzNg",
+  "1ljrJt3wFig",
+  "9nbyqOco7uA",
+  "yCEzPfQnV1Q",
+  "r2P29Nch2mo",
+  "ufsNZl37PPQ",
+  "8Bh1fbCXUXU",
+  "qqBa_uxs6v8",
+  "EC58xWCqQVc",
+  "FXrxEGaNeWs",
+  "3cqm5Zf_d-I",
+  "VlYz52AaH2g",
+  "dX5PoHDFN7Y",
+  "uqtDgQ1gs8E",
+  "biFPD4Rf4hw",
+  "UTaBuuOg49I",
+  "OY938K5ki4c",
+  "8dH2OQF7ps",
+  "FH3Mu8SqtyQ",
+  "tL1npwkRyGY",
+  "hasjSZqmqvQ",
+  "9RBuL5Je8u8",
+  "8G5JdOHc93M",
+  "-gSTE9an7c0",
+  "vRHyJR44XRM",
+  "dmPExFIySYA",
+  "5EpxdX04K_c",
+  "coFZYOvbV7o",
+  "Wxhv6GOLZqE",
+  "hb5cZoQYsAZ",
+  "dCwC0TupORU",
+  "WAe4IR9PEAQ",
+  "WNJPgR9A1ms",
+  "Z4vZh-HvYuM",
+  "3p8aEZF-wzQ",
+  "7DDfQTy5B8Q",
+  "_difdEhyJuk",
+  "PvsvQRf7Eu8",
+  "QHXXjxsIYBw",
+  "eTPp5n_SqdY",
+  "GQ1dQc0pTvQ",
+  "VZXZqO4TysI",
+  "YpPREKDXlcI",
+  "EreDIVy6pQg",
+  "RyTRGaX774g",
+  "h5j4CfhOWS4",
+  "taKWOFl8H0tB",
+  "pBXtvV-Nn1s",
+  "K-RupPa2_Tk",
+  "XhGyyEEwHmA",
+  "muXbtwFd3dh",
+  "nP1griQaQH4",
+  "H7kJxSoInrQ",
+  "AE8Wr6TRcKc",
+  "kQKfsWyxLoI",
+  "EnW168w4KHk"
+ ],
+ "seedVideosWorld": [
+  "Ss9Wf4CWNaU",
+  "WoE400DRHCE",
+  "Osk5F4wWtgU",
+  "hkDhRJyEu_M",
+  "lUOk5_ljWI0",
+  "cOAjWCwQRfY",
+  "aryM6kWAxwM",
+  "yW8pVhGSIq4",
+  "DC5ompuoq7Y",
+  "kCQFqK_b1Ns",
+  "jgdet_V9kd0",
+  "Goc0_dzoTWI",
+  "Q5ijX1SKUtM",
+  "0kaHZLy0nMY",
+  "6gkAYDc58b8",
+  "dH64pEOzBkc",
+  "mphpwyI2q0Q",
+  "Qko4zYEoGeo",
+  "oP9kLt1kqCQ",
+  "9kBuygwuiNk",
+  "CbXufX0-DnA",
+  "tPiJ0XObm4k",
+  "jilplDZKpV8",
+  "VgljxVh5LN4",
+  "rDRyyVw4Sbw",
+  "MDTjwwvOcW0",
+  "te5Nx4ioE6w",
+  "ctv76NLOijw",
+  "lYRWzLjRntM",
+  "kIgjZRf_HLc",
+  "3W3SdARU7VY",
+  "ma-rkVCj-bE",
+  "kBqB_impbxc",
+  "F6A7oLdeSaQ",
+  "tH_yyxkt-hg",
+  "YSyCkj_OsyQ",
+  "QP2nE4TdTM4",
+  "3sWX2SuYK48",
+  "9KfPd5asUI8",
+  "AMsaicY_jI8",
+  "SL3aqL1Cubg",
+  "_e1E2r5rvYo",
+  "HlP1bs64y5I",
+  "QVUOBxeHywM",
+  "-hQHaREfD5s",
+  "gU3MM12RUGU",
+  "tZmTba0NJVk",
+  "IEaWf8xsTiE",
+  "sFhw4ed-ths",
+  "rsIJpLewE6Q",
+  "ODI2-vImqgo",
+  "0pxLC3qClYs",
+  "svsAENDGKH4",
+  "4oMqYEgNiAs",
+  "MDCu-xRXwuA",
+  "Gc2Sh5imEnM",
+  "NklI795xTgA",
+  "yRnoAT-WoyU",
+  "xt_V-jT35Ko",
+  "ahJmJGX38CM",
+  "pEnOm98XzP0",
+  "MwJwUOiR6wg",
+  "8sXSzN1PP5Q",
+  "UabPa4CzBU",
+  "QQKrYRgHi_o",
+  "ppaCJOaCeYo",
+  "JXZjzWmOBjI",
+  "WgLmN0G3tLg"
+ ]
+}

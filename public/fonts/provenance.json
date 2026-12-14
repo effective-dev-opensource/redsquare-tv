@@ -1,0 +1,10 @@
+{
+  "acquiredAt": "2026-11-06",
+  "license": "SIL Open Font License 1.1; full unmodified notices distributed alongside each font",
+  "fonts": [
+    {"family": "Golos Text", "file": "golos-text.ttf", "source": "https://github.com/google/fonts/tree/main/ofl/golostext", "gitBlobSha": "05ee5ecc570b97818e24e58693662cd8294fdfc9", "notice": "GolosText-OFL.txt"},
+    {"family": "Unbounded", "file": "unbounded.ttf", "source": "https://github.com/google/fonts/tree/main/ofl/unbounded", "gitBlobSha": "e3c064ddfa3acdd3af2e0f06cd2f2288cc4fcae3", "notice": "Unbounded-OFL.txt"}
+  ],
+  "fallback": "system-ui, sans-serif",
+  "modifications": "None"
+}

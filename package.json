@@ -1,0 +1,42 @@
+{
+  "name": "redsquare-tv",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curated Russian-interface video library about engineering, space, science and IT films",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "start": "next start",
+    "build": "next build",
+    "lint": "eslint src tests scripts --max-warnings=0",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "verify": "npm run lint && npm run typecheck && npm test && npm run build",
+    "deploy:manifest": "node scripts/deploy.mjs --dry-run",
+    "deploy:production": "node scripts/deploy.mjs --deploy --noncommercial-hobby",
+    "catalog:import": "python3 scripts/catalog-import.py",
+    "catalog:metadata": "node scripts/catalog-metadata.mjs",
+    "catalog:check": "python3 scripts/catalog-check.py",
+    "test:browser": "node scripts/browser-check.mjs",
+    "verify:payload": "node scripts/payload-check.mjs",
+    "verify:runtime": "node scripts/runtime-check.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.5",
+    "playwright-core": "1.59.1",
+    "typescript": "6.0.3"
+  }
+}

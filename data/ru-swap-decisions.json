@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "about": "Reviewed decisions for Russian dub swaps. Rejected pairs are never applied; accepted pairs are listed in data/ru-swaps.json.",
+  "sameIdChannels": [
+    "Lex Fridman"
+  ],
+  "channelNames": {
+    "Vert Dider (backup channel)": "Vert Dider"
+  },
+  "pairs": {
+    "bBC-nXj3Ng4": {
+      "keep": true,
+      "reason": "Medium: frames at 25% and 60% match the 3Blue1Brown original; duration ratio 1.04 (browser check 2026-11-11)."
+    },
+    "C_78DM8fG6E": {
+      "keep": true,
+      "reason": "Medium: same TED talk frames at 25% and 60%; duration identical (browser check 2026-11-11)."
+    },
+    "hJP5GqnTrNo": {
+      "keep": true,
+      "reason": "Medium: same TED talk frames at 25% and 60%; duration identical (browser check 2026-11-11)."
+    },
+    "KRvv0QdruMQ": {
+      "keep": false,
+      "reason": "Medium: the Russian upload is a remix with added material (1.23x length, different scenes at the same positions), not a dub."
+    },
+    "YI3tsmFsrOg": {
+      "keep": false,
+      "reason": "Medium: the Russian upload is a remix inside a TV frame with added material (1.4x length), not a dub."
+    },
+    "-Ht4qiDRZE8": {
+      "keep": false,
+      "reason": "Low: title-only match on Ted Rus (plan: drop)."
+    },
+    "fjbWr3ODbAo": {
+      "keep": false,
+      "reason": "Low: title-only match on Ted Rus (plan: drop)."
+    },
+    "YrtANPtnhyg": {
+      "keep": false,
+      "reason": "Low: title-only match on Ted Rus (plan: drop)."
+    },
+    "zFhYJRqz_xk": {
+      "keep": false,
+      "reason": "Low: title-only match, different title meaning (plan: drop)."
+    },
+    "sNhhvQGsMEc": {
+      "keep": true,
+      "reason": "The Russian upload combines parts 1 and 2 of the Fermi Paradox; kept by editorial decision."
+    },
+    "yS1ibDImAYU": {
+      "keep": false,
+      "reason": "High by title, but the Russian upload is 1.58x longer and shows different scenes at 25% and 60% of the runtime: a remix, not a dub (frame comparison 2026-11-11)."
+    },
+    "mht-1c4wc0Q": {
+      "keep": true,
+      "reason": "PBS Space Time Russian version is 0.58x long (sponsor segment and parts cut); kept because the plan gives Russian priority for PBS pairs."
+    }
+  },
+  "audioEvidence": "137 of 141 checked Russian IDs have a Russian YouTube ASR track (captions.list, 2026-11-11); Vert Dider KZeIEiBrT_w, rAYW9n8i-C4, 3LopI4YeC4I and zUyH3XhpLTo have no caption tracks and are kept as Vert Dider studio voice-overs."
+}

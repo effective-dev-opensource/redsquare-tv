@@ -1,0 +1,29 @@
+# Defense in depth; scripts/deploy.mjs applies the authoritative allowlist.
+**
+!package.json
+!package-lock.json
+!next.config.ts
+!tsconfig.json
+!next-env.d.ts
+!eslint.config.mjs
+!src
+!src/**
+!public
+!public/fonts
+!public/fonts/golos-text.ttf
+!public/fonts/unbounded.ttf
+!public/fonts/GolosText-OFL.txt
+!public/fonts/Unbounded-OFL.txt
+
+# Never upload local or private material, including files nested in app folders.
+**/.env*
+**/.*
+**/*.map
+**/*.pem
+**/*.key
+**/*.log
+**/*private*
+**/*transcript*
+**/AGENTS.md
+**/CLAUDE.md
+**/README.md

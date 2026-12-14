@@ -1,0 +1,645 @@
+{
+  "version": 1,
+  "generatedBy": "editorial review",
+  "films": [
+    {
+      "id": "film-beautiful-mind",
+      "titleRu": "Игры разума",
+      "originalTitle": "A Beautiful Mind",
+      "year": 2001,
+      "kind": "feature",
+      "descriptionRu": "Молодой математик Джон Нэш ищет идею, которая позволит ему оставить след в науке, и создаёт новый подход к теории игр. Блестящая академическая карьера постепенно сталкивается с испытаниями, которые оказываются сложнее любой математической задачи. Биографическая драма о гениальности, научном поиске и человеческой способности продолжать работу вопреки обстоятельствам.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "bef89c70015ddbfd257e42963cc49e22",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/d6/57/d6578af4a5c89696bbcdaac47bacc1fd.jpg"
+      },
+      "durationSeconds": 8119,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Фильмач — фильмы и сериалы онлайн",
+      "uploaderUrl": "https://rutube.ru/channel/32181632/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Игры разума (фильм, 2001)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-something-ventured",
+      "titleRu": "Немного риска",
+      "originalTitle": "Something Ventured",
+      "year": 2011,
+      "kind": "documentary",
+      "descriptionRu": "Несколько инвесторов начинают вкладывать деньги в компании, которые традиционный бизнес считает слишком странными и рискованными. Именно их капитал помогает появиться и вырасти Intel, Apple, Atari, Cisco и другим будущим технологическим гигантам. Документальная история о людях, которые фактически создали современную индустрию венчурного капитала.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "wFMtRwVLMNU"
+      },
+      "durationSeconds": 4770,
+      "audioLanguage": "ru",
+      "audioEvidence": "YouTube ASR track: ru",
+      "uploader": "Regolith",
+      "uploaderUrl": "https://www.youtube.com/channel/UCk5Xdvm4LEX7di-Zbdya7UQ",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Something Ventured: История венчурного капитала и технологической революции",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-pirates-of-silicon-valley",
+      "titleRu": "Пираты Силиконовой долины",
+      "originalTitle": "Pirates of Silicon Valley",
+      "year": 1999,
+      "kind": "feature",
+      "descriptionRu": "Пока персональный компьютер остаётся увлечением небольшой группы энтузиастов, Стив Джобс и Билл Гейтс понимают, что перед ними начало огромной индустрии. Apple и Microsoft проходят путь от небольших команд до компаний, определяющих будущее персональных компьютеров. История амбиций, конкуренции и рождения той Кремниевой долины, которую мы знаем сегодня.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "f017bbcc6b58b6c2ef20b19e34d25836",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2026-05-08/c2/a7/c2a740e7e2c2ab8ca68c070541b6fe1f.jpg"
+      },
+      "durationSeconds": 5806,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "ТВОЙ КИНОТЕАТР | MOVIE TIME CINEMA",
+      "uploaderUrl": "https://rutube.ru/channel/38284124/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Пираты Силиконовой Долины (1999) / Пираты Кремниевой долины / Pirates of Silicon Valley",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-triumph-of-the-nerds-1",
+      "titleRu": "Триумф гиков, часть 1",
+      "originalTitle": "Triumph of the Nerds, part 1",
+      "year": 1996,
+      "kind": "documentary",
+      "descriptionRu": "Компьютеры постепенно выбираются из университетов и корпораций и оказываются на столах обычных людей. В центре истории — IBM, Microsoft, Apple и предприниматели и инженеры, превратившие персональный компьютер в массовый продукт. Документальная хроника первых десятилетий компьютерной революции, рассказанная её непосредственными участниками.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "ACt6xsMt5Uk"
+      },
+      "durationSeconds": 3038,
+      "audioLanguage": "en",
+      "audioEvidence": "YouTube ASR track: en",
+      "uploader": "CMDR razorlight",
+      "uploaderUrl": "https://www.youtube.com/channel/UCVrZ8TMz1nc1vFtOOzvnIyg",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Triumph of the Nerds (1 of 3) 4K Upscaled",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-triumph-of-the-nerds-2",
+      "titleRu": "Триумф гиков, часть 2",
+      "originalTitle": "Triumph of the Nerds, part 2",
+      "year": 1996,
+      "kind": "documentary",
+      "descriptionRu": "Компьютеры постепенно выбираются из университетов и корпораций и оказываются на столах обычных людей. В центре истории — IBM, Microsoft, Apple и предприниматели и инженеры, превратившие персональный компьютер в массовый продукт. Документальная хроника первых десятилетий компьютерной революции, рассказанная её непосредственными участниками.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "9JLIuSZ3Gbg"
+      },
+      "durationSeconds": 3047,
+      "audioLanguage": "en",
+      "audioEvidence": "YouTube ASR track: en",
+      "uploader": "CMDR razorlight",
+      "uploaderUrl": "https://www.youtube.com/channel/UCVrZ8TMz1nc1vFtOOzvnIyg",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Triumph of the Nerds (2 of 3) 4K Upscaled",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-triumph-of-the-nerds-3",
+      "titleRu": "Триумф гиков, часть 3",
+      "originalTitle": "Triumph of the Nerds, part 3",
+      "year": 1996,
+      "kind": "documentary",
+      "descriptionRu": "Компьютеры постепенно выбираются из университетов и корпораций и оказываются на столах обычных людей. В центре истории — IBM, Microsoft, Apple и предприниматели и инженеры, превратившие персональный компьютер в массовый продукт. Документальная хроника первых десятилетий компьютерной революции, рассказанная её непосредственными участниками.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "hyOlLs2ApU0"
+      },
+      "durationSeconds": 3039,
+      "audioLanguage": "en",
+      "audioEvidence": "YouTube ASR track: en",
+      "uploader": "CMDR razorlight",
+      "uploaderUrl": "https://www.youtube.com/channel/UCVrZ8TMz1nc1vFtOOzvnIyg",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Triumph of the Nerds (3 of 3) 4K Upscaled",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-revolution-os",
+      "titleRu": "Revolution OS",
+      "originalTitle": "Revolution OS",
+      "year": 2001,
+      "kind": "documentary",
+      "descriptionRu": "В мире коммерческого программного обеспечения возникает альтернативная идея: программы могут создаваться открыто и принадлежать сообществу. GNU, Linux и движение open source постепенно превращаются из эксперимента энтузиастов в серьёзную силу технологической индустрии. История Ричарда Столлмана, Линуса Торвальдса и философии, без которой сложно представить современную разработку.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "n1F_MfLRlX0"
+      },
+      "durationSeconds": 5497,
+      "audioLanguage": "ru",
+      "audioEvidence": "YouTube ASR track: ru",
+      "uploader": "Дмитрий Бачило",
+      "uploaderUrl": "https://www.youtube.com/channel/UC5dgoavpIertLkNDDITDoBQ",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Revolution OS (правильный перевод)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-tetris",
+      "titleRu": "Тетрис",
+      "originalTitle": "Tetris",
+      "year": 2023,
+      "kind": "feature",
+      "descriptionRu": "Разработчик игр Хэнк Роджерс обнаруживает простую советскую головоломку и понимает, что перед ним потенциальный мировой хит. Но чтобы получить права на Tetris, ему приходится отправиться в СССР и разобраться в сложной системе лицензий, посредников и государственных организаций. История о том, как одна из самых известных компьютерных игр мира превратилась из программы советского инженера в глобальный феномен.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "68c8e87ac9a98a3422103b1a4d0618fa",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2026-10-09/18/a9/18a911fdb260646b123e93c9cacc2aec.jpg"
+      },
+      "durationSeconds": 7064,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Фильмач — фильмы и сериалы онлайн",
+      "uploaderUrl": "https://rutube.ru/channel/32181632/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Тетрис (фильм, 2022)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-startup-2014",
+      "titleRu": "Стартап",
+      "originalTitle": "Стартап",
+      "year": 2014,
+      "kind": "feature",
+      "descriptionRu": "Два российских программиста начинают работать над технологией поиска информации в интернете и постепенно превращают идею в большую компанию. Им приходится искать инвестиции, собирать команду и конкурировать на рынке, существование которого ещё недавно трудно было представить. Художественная биография, вдохновлённая историей создания «Яндекса».",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "oxUgzgAiCe8"
+      },
+      "durationSeconds": 5165,
+      "audioLanguage": "ru",
+      "audioEvidence": "YouTube ASR track: ru",
+      "uploader": "Alexey Panichev",
+      "uploaderUrl": "https://www.youtube.com/channel/UChXtW5jqQMYcY6bbWEyNmQA",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Стартап (2014)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "4Q7FTjhvZ7Y",
+      "titleRu": "Code Rush",
+      "originalTitle": "Code Rush",
+      "year": 2000,
+      "kind": "documentary",
+      "descriptionRu": "Netscape проигрывает браузерную войну Microsoft и решается на необычный шаг — открыть исходный код своего браузера. Камера наблюдает за разработчиками практически изнутри команды: дедлайны, баги, ночная работа и попытка выпустить огромный проект вовремя. Редкая документальная возможность увидеть настоящую software-команду конца 1990-х в момент рождения Mozilla.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "4Q7FTjhvZ7Y"
+      },
+      "durationSeconds": 3369,
+      "audioLanguage": "en",
+      "audioEvidence": "YouTube ASR track: en",
+      "uploader": "The Documentary Network",
+      "uploaderUrl": "https://www.youtube.com/channel/UC4FrvWBLhbOkpgOHj-jz6Ww",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Project Code Rush - The Beginnings of Netscape / Mozilla Documentary",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-startup-com",
+      "titleRu": "Startup.com",
+      "originalTitle": "Startup.com",
+      "year": 2001,
+      "kind": "documentary",
+      "descriptionRu": "Два друга решают воспользоваться бумом доткомов и создают интернет-компанию govWorks. Инвестиции, быстрый рост и внимание прессы превращают небольшую идею в компанию стоимостью десятки миллионов долларов — но одновременно испытывают отношения основателей. Документальная хроника стартапа, снятая непосредственно во время знаменитого пузыря доткомов.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "eg71l-1lwFE"
+      },
+      "durationSeconds": 6187,
+      "audioLanguage": "en",
+      "audioEvidence": "YouTube ASR track: en",
+      "uploader": "404 Archives",
+      "uploaderUrl": "https://www.youtube.com/channel/UCK_5Kqrn6Z1FOD4imNcPipQ",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Startup.com (2001) Full Documentary",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-social-network",
+      "titleRu": "Социальная сеть",
+      "originalTitle": "The Social Network",
+      "year": 2010,
+      "kind": "feature",
+      "descriptionRu": "Студент Гарварда Марк Цукерберг запускает сайт, который сначала предназначен лишь для университетского сообщества. Проект стремительно распространяется по кампусам и превращается в Facebook, а дружеские договорённости основателей — в многомиллионные судебные споры. История рождения одной из крупнейших интернет-компаний мира и цены стремительного успеха.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "718bf9219a8d802efc6c0adb32af918a",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2026-11-10/17/f5/17f55ec47a1e9b82d77ae57108d3f7a5.jpg"
+      },
+      "durationSeconds": 7235,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Фильмач — фильмы и сериалы онлайн",
+      "uploaderUrl": "https://rutube.ru/channel/32181632/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Социальная сеть (фильм, 2010)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-snowden",
+      "titleRu": "Сноуден",
+      "originalTitle": "Snowden",
+      "year": 2016,
+      "kind": "feature",
+      "descriptionRu": "Молодой специалист оказывается внутри американской разведывательной инфраструктуры и получает доступ к системам глобального наблюдения. Постепенно он приходит к выводу, что масштабы сбора данных значительно превосходят представления общества о государственной слежке. История Эдварда Сноудена и одной из самых громких утечек секретной информации цифровой эпохи.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "b6af2c9d35354ab4883153bae4628e52",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2024-10-08/62/b3/62b3156a45b1fa24b4c5f7c8020289ae.jpg"
+      },
+      "durationSeconds": 8110,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Смотри кино!",
+      "uploaderUrl": "https://rutube.ru/channel/32869212/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Сноуден | Snowden (2016)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-on-takoy-odin",
+      "titleRu": "Он такой один",
+      "originalTitle": "Он такой один",
+      "year": 2021,
+      "kind": "documentary",
+      "descriptionRu": "В России появляется необычная идея — построить большой банк вообще без традиционных банковских отделений. Тинькофф постепенно проходит путь от кредитных карт до технологической компании с собственной экосистемой цифровых сервисов. Документальная история создания и развития одного из самых заметных российских финтех-проектов.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "Ba0OQ-VN9pU"
+      },
+      "durationSeconds": 5950,
+      "audioLanguage": "ru",
+      "audioEvidence": "YouTube ASR track: ru",
+      "uploader": "СНЯТЬКВ.РФ",
+      "uploaderUrl": "https://www.youtube.com/channel/UCut7hKoiVQ28XMtIThhtRbQ",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Он такой один — фильм Андрея Лошака к 15 летию Тинькофф",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-durov",
+      "titleRu": "Дуров",
+      "originalTitle": "Дуров",
+      "year": 2021,
+      "kind": "documentary",
+      "descriptionRu": "Молодой программист Павел Дуров создаёт «ВКонтакте», а после ухода из компании запускает Telegram. При этом сам предприниматель почти не появляется перед камерами, поэтому создатели фильма пытаются собрать его портрет через людей, которые работали и общались с ним. Документальная история одного из самых закрытых предпринимателей русскоязычного интернета.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "BlpIa7gdbYc"
+      },
+      "durationSeconds": 5647,
+      "audioLanguage": "ru",
+      "audioEvidence": "YouTube ASR track: ru",
+      "uploader": "Амурские волны",
+      "uploaderUrl": "https://www.youtube.com/channel/UCARL9QG1xe_YF8BPb-c59EQ",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Павел Дуров. Запрещённый фильм-биография",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "WXuK6gekU1Y",
+      "titleRu": "AlphaGo",
+      "originalTitle": "AlphaGo",
+      "year": 2017,
+      "kind": "documentary",
+      "descriptionRu": "Команда DeepMind создаёт программу, которая должна решить одну из самых сложных для искусственного интеллекта задач — научиться играть в го. Настоящей проверкой становится матч с одним из сильнейших игроков мира Ли Седолем, за которым наблюдают миллионы людей. Документальный фильм о моменте, когда возможности машинного обучения перестали быть интересны только исследователям.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "-SriArBR1vU"
+      },
+      "durationSeconds": 5429,
+      "audioLanguage": "ru",
+      "audioEvidence": "YouTube ASR track: ru",
+      "uploader": "Дарья Лебедева",
+      "uploaderUrl": "https://www.youtube.com/channel/UCWLFWjQ4N4-kHeL3o5peQKA",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "AlphaGo (21.04.2017, документальный)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-plata-za-risk",
+      "titleRu": "Плата за риск",
+      "originalTitle": "Плата за риск",
+      "year": 2026,
+      "kind": "documentary",
+      "descriptionRu": "После ухода из Тинькофф группа бывших руководителей и разработчиков решает начать всё заново — на этот раз в Мексике. Команда строит Plata с нуля: создаёт технологическую платформу, запускает финансовые продукты, собирает международную команду и получает банковскую лицензию. Документальный фильм о том, как опыт одной технологической компании превращается в попытку построить другую — уже в новой стране и на новом рынке.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "pWwQmikOoqg"
+      },
+      "durationSeconds": 7202,
+      "audioLanguage": "ru",
+      "audioEvidence": "research: ru original",
+      "uploader": "Plata People",
+      "uploaderUrl": "https://www.youtube.com/channel/UCvcW80XmWf-90UeyVmq9G4g",
+      "uploaderType": "official",
+      "providerTitle": "Плата за риск — Олег Тиньков и команда построили всё заново",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-the-internship",
+      "titleRu": "Кадры",
+      "originalTitle": "The Internship",
+      "year": 2013,
+      "kind": "feature",
+      "descriptionRu": "Два продавца остаются без работы и неожиданно получают шанс пройти стажировку в Google. Среди молодых программистов и технических гениев им приходится осваивать совершенно незнакомую корпоративную культуру. Лёгкая комедия о столкновении старого бизнеса с новым технологическим миром.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "budNo4BULN8"
+      },
+      "durationSeconds": 7502,
+      "audioLanguage": "ru",
+      "audioEvidence": "YouTube ASR track: ru",
+      "uploader": "The 1st Lion",
+      "uploaderUrl": "https://www.youtube.com/channel/UCNZO_aRzYD7-o0cM-4rDLHQ",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "The Internship 2013 D HDRip 2100Mb UNRATED",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-ready-player-one",
+      "titleRu": "Первому игроку приготовиться",
+      "originalTitle": "Ready Player One",
+      "year": 2018,
+      "kind": "feature",
+      "descriptionRu": "В недалёком будущем миллионы людей проводят большую часть жизни в огромной виртуальной вселенной OASIS. После смерти её создателя пользователи узнают, что внутри мира спрятана серия загадок, победитель которой получит контроль над всей системой. Цифровое приключение о виртуальной реальности, играх и мире, в котором код становится новой территорией борьбы за власть.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "9ebe29251a4dce3529a00384f77e9c49",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/9f/f0/9ff072c5fa31f46f37e286a022844bd0.jpg"
+      },
+      "durationSeconds": 8398,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Фильмач — фильмы и сериалы онлайн",
+      "uploaderUrl": "https://rutube.ru/channel/32181632/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Первому игроку приготовиться (фильм, 2018)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-her",
+      "titleRu": "Она",
+      "originalTitle": "Her",
+      "year": 2013,
+      "kind": "feature",
+      "descriptionRu": "Одинокий писатель устанавливает новую операционную систему с искусственным интеллектом и неожиданно обнаруживает в ней интересного собеседника. Цифровой помощник постепенно становится другом, а затем отношения человека и программы выходят далеко за пределы обычного интерфейса. Тихая история о близости, одиночестве и том, что произойдёт, если искусственный интеллект действительно научится понимать человека.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "4431bc9bb80bc80bccdfccb7e5d99cb9",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2026-02-17/ae/30/ae303d65a5bbe0e2501e47278b328feb.jpg"
+      },
+      "durationSeconds": 7551,
+      "audioLanguage": "ru",
+      "audioEvidence": "provider default: none",
+      "uploader": "ТВОЙ КИНОТЕАТР | MOVIE TIME CINEMA",
+      "uploaderUrl": "https://rutube.ru/channel/38284124/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Она (2013) / Her",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-sneakers",
+      "titleRu": "Тихушники",
+      "originalTitle": "Sneakers",
+      "year": 1992,
+      "kind": "feature",
+      "descriptionRu": "Команда специалистов зарабатывает на жизнь проверкой систем безопасности, проникая туда, куда обычным людям вход запрещён. Очередное задание приводит их к устройству, способному разрушить существующие системы шифрования. Умное и ироничное кино о криптографии, социальной инженерии и информационной безопасности задолго до того, как cybersecurity стал массовой темой.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "ae08e26bf661180619bb0dfa20a2f898",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2026-10-15/09/7f/097fcb4aabfee03cb0a3bc1028e8d15c.jpg"
+      },
+      "durationSeconds": 7525,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Фильмач — фильмы и сериалы онлайн",
+      "uploaderUrl": "https://rutube.ru/channel/32181632/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Тихушники (фильм, 1992)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-the-matrix",
+      "titleRu": "Матрица",
+      "originalTitle": "The Matrix",
+      "year": 1999,
+      "kind": "feature",
+      "descriptionRu": "Программист Томас Андерсон ведёт двойную жизнь: днём работает в корпорации, ночью под именем Нео ищет загадочного хакера Морфеуса. Поиск приводит его к открытию, которое полностью меняет представление о реальности и месте человека в мире машин. Культовая история, превратившая программы, виртуальную реальность и искусственный интеллект в философский миф конца XX века.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "307c52af7c3e122855aea0899c247971",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2026-11-11/ee/73/ee739e347bd3abcf0edd3d68833af8f8.jpg"
+      },
+      "durationSeconds": 8178,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Фильмач — фильмы и сериалы онлайн",
+      "uploaderUrl": "https://rutube.ru/channel/32181632/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Матрица (фильм, 1999)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-antitrust",
+      "titleRu": "Опасная правда",
+      "originalTitle": "Antitrust",
+      "year": 2001,
+      "kind": "feature",
+      "descriptionRu": "Молодой талантливый программист получает работу мечты в одной из крупнейших технологических корпораций мира. Но за красивым кампусом и обещаниями изменить будущее обнаруживаются методы, о которых сотрудникам компании лучше не задавать вопросов. История о власти технологических монополий, цене интеллектуальной собственности и разработчике, который слишком много узнал.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "8a30e5152775c4d273f7b0a22b779337",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2025-04-14/0d/e2/0de20bf6feaf960ac030e02129c4a480.jpg"
+      },
+      "durationSeconds": 6515,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Смотреть онлайн",
+      "uploaderUrl": "https://rutube.ru/channel/33284182/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Опасная правда | Antitrust (2001)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-swordfish",
+      "titleRu": "Пароль «Рыба-меч»",
+      "originalTitle": "Swordfish",
+      "year": 2001,
+      "kind": "feature",
+      "descriptionRu": "Талантливому хакеру предлагают огромные деньги за участие в операции, связанной со взломом защищённой финансовой системы. То, что начинается как техническая задача, быстро превращается в опасную игру, где почти никто не говорит всей правды. Голливудский взгляд на хакеров начала 2000-х — эффектный, преувеличенный и очень характерный для своей эпохи.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "ddf4e3280df11649ede43356931347f7",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/e7/b1/e7b14059ada2bc56382fed1ff3c5528a.jpg"
+      },
+      "durationSeconds": 5956,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Смотри кино!",
+      "uploaderUrl": "https://rutube.ru/channel/32869212/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Пароль «Рыба-меч» | Swordfish (2001)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-who-am-i",
+      "titleRu": "Кто я",
+      "originalTitle": "Who Am I - Kein System ist sicher",
+      "year": 2014,
+      "kind": "feature",
+      "descriptionRu": "Молодой программист Бенджамин чувствует себя незаметным для окружающего мира, пока не знакомится с группой хакеров. Вместе они начинают устраивать всё более дерзкие цифровые атаки, пытаясь заслужить признание международного хакерского сообщества. Но игра с виртуальной идентичностью постепенно становится настолько сложной, что отличить правду от созданной героями версии реальности становится всё труднее.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "a5915683801581dc21846cc84756f006",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2026-10-29/9a/6e/9a6e5a2f7426c702191a0a872c99b0aa.jpg"
+      },
+      "durationSeconds": 6108,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Фильмач — фильмы и сериалы онлайн",
+      "uploaderUrl": "https://rutube.ru/channel/32181632/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Кто я (фильм, 2014)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "film-ex-machina",
+      "titleRu": "Из машины",
+      "originalTitle": "Ex Machina",
+      "year": 2014,
+      "kind": "feature",
+      "descriptionRu": "Молодой программист выигрывает возможность провести неделю в доме загадочного основателя крупнейшей технологической компании. Там ему предлагают принять участие в эксперименте и определить, обладает ли созданный компанией человекоподобный искусственный интеллект настоящим сознанием. Камерный технотриллер о границе между интеллектом, сознанием, манипуляцией и человеческим желанием создать кого-то похожего на себя.",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "rutube",
+        "videoId": "e7a7443b1ed39a5bab81153150dcde0f",
+        "thumbnailUrl": "https://pic.rtbcdn.ru/video/2025-06-25/5f/0c/5f0cb1ab9ede48adb38f87936dcfc0fb.jpg"
+      },
+      "durationSeconds": 6498,
+      "audioLanguage": "ru",
+      "audioEvidence": "RUTUBE auto captions: Русский • Авто",
+      "uploader": "Смотри кино!",
+      "uploaderUrl": "https://rutube.ru/channel/32869212/",
+      "uploaderType": "unofficial-reupload",
+      "providerTitle": "Из машины | Ex Machina (2014,4K)",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "YCjNT9qGjh4",
+      "titleRu": "Half-Life 2: 20th Anniversary Documentary",
+      "originalTitle": "Half-Life 2: 20th Anniversary Documentary",
+      "year": 2024,
+      "kind": "documentary",
+      "categoryIds": [
+        "films"
+      ],
+      "playback": {
+        "provider": "youtube",
+        "videoId": "YCjNT9qGjh4"
+      },
+      "durationSeconds": 7278,
+      "audioLanguage": "en",
+      "audioEvidence": "YouTube ASR track: en",
+      "uploader": "Valve",
+      "uploaderUrl": "https://www.youtube.com/channel/UCg0FSqPeiGD_lIiPaaAehQg",
+      "uploaderType": "official",
+      "providerTitle": "Half-Life 2: 20th Anniversary Documentary",
+      "checkedAt": "2026-11-11"
+    }
+  ],
+  "removed": [
+    {
+      "id": "JQymn5flcek",
+      "reason": "no copy playable in Russia (2026-11-11: JQymn5flcek allowed only in US/CA, iaGaz-iyYd8 only in NL, O3MH05KGiTU and the Russian 527Gfi-HAMc blocked in RU; RUTUBE search found none); the catalog card is removed"
+    }
+  ]
+}
