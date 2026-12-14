@@ -92,7 +92,7 @@ def apply_films(cards, shards, films):
             raise ValueError('Invalid film YouTube ID: ' + film['id'])
         if playback['provider'] == 'rutube' and not (re.fullmatch(r'[0-9a-f]{32}', playback['videoId']) and re.fullmatch(r'https://pic\.(rtbcdn|rutube)\.ru/\S+', playback.get('thumbnailUrl', ''))):
             raise ValueError('Invalid film RUTUBE playback: ' + film['id'])
-        # Titles are always the provider's own title ; the curated list name stays as search text.
+        # Titles are always the provider's own title; the curated list name stays as search text.
         fields = {
             'title': film['providerTitle'], 'originalTitle': film['titleRu'], 'audioLanguage': film['audioLanguage'],
             'durationSeconds': film['durationSeconds'], 'source': 'film', 'year': film.get('year'),
@@ -156,7 +156,7 @@ def apply_swaps(cards, swaps):
 
 
 def apply_curated(cards, shards, curated):
-    """curated Russian videos (data/ru-curated.json): new cards with YouTube stats and top comments."""
+    """Curated Russian videos (data/ru-curated.json): new cards with YouTube stats and top comments."""
     existing = {card['id'] for card in cards}
     videos = curated['videos']
     ids = [video['id'] for video in videos]

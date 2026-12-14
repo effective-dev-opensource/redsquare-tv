@@ -9,7 +9,7 @@ export interface LocalState {
 type StorageBoundary = Pick<Storage, "getItem" | "setItem" | "removeItem">;
 export const STORAGE_KEY = "redsquare-tv:preferences:v2";
 export const LEGACY_STORAGE_KEY = "redsquare-tv:preferences:v1";
-// Card IDs: HackerTube/curated YouTube IDs and Film slugs ("film-the-matrix").
+// Card IDs: HackerTube/curated YouTube IDs and film slugs ("film-the-matrix").
 const validId = /^(?:[A-Za-z0-9_-]{11}|film-[a-z0-9]+(?:-[a-z0-9]+)*)$/;
 export function initialState(): LocalState {
   return { version: 2, watched: {}, theme: "system", menuCollapsed: false };

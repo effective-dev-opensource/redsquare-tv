@@ -51,8 +51,13 @@ npm start
 | `src/data/generated` | Generated catalog that the site reads |
 | `data` | Editable catalog inputs: films, dubs, curated and Habr videos |
 | `scripts` | Catalog import, browser checks and deployment |
+| `docs` | Architecture, catalog rules and technical decisions |
+
+Start with [Architecture](docs/ARCHITECTURE.md). Instructions for AI coding agents are in [CLAUDE.md](CLAUDE.md); `AGENTS.md` is a link to the same file.
 
 ## Updating the catalog
+
+Selection rules are in [docs/CATALOG.md](docs/CATALOG.md).
 
 1. Edit the files in `data/`.
 2. Download the HackerTube export from https://hackertube.org and run the import:

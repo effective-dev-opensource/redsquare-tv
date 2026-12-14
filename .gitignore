@@ -21,3 +21,10 @@ __pycache__/
 *.pyc
 
 .DS_Store
+
+# Local AI agent setup and private project memory
+.claude/
+.agents/
+.codex/
+.memory-bank/
+CLAUDE.local.md
